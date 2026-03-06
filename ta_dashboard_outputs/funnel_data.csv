@@ -1,0 +1,6 @@
+stage,candidate_count,conversion_rate,pct_of_total,dropped_at_stage,sort_order
+Application,1470,1.0,100.0,853,0
+Screen,617,0.4197,42.0,225,1
+Interview,392,0.6353,26.7,182,2
+Offer,210,0.5357,14.3,22,3
+Hire,188,0.8952,12.8,0,4

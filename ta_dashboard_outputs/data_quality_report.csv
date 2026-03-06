@@ -1,0 +1,38 @@
+column,dtype,total_records,non_null,null_count,null_pct,completeness,anomaly_status,anomaly_flag,anomaly_note
+age,int64,1470,1470,0,0.0,100.0,OK,False,None
+attrition,int64,1470,1470,0,0.0,100.0,OK,False,None
+business_travel,object,1470,1470,0,0.0,100.0,OK,False,None
+daily_rate,int64,1470,1470,0,0.0,100.0,OK,False,None
+department,object,1470,1470,0,0.0,100.0,OK,False,None
+distance_from_home,int64,1470,1470,0,0.0,100.0,OK,False,None
+education,int64,1470,1470,0,0.0,100.0,OK,False,None
+education_field,object,1470,1470,0,0.0,100.0,OK,False,None
+env_satisfaction,int64,1470,1470,0,0.0,100.0,OK,False,None
+gender,object,1470,1470,0,0.0,100.0,OK,False,None
+hourly_rate,int64,1470,1470,0,0.0,100.0,OK,False,None
+job_involvement,int64,1470,1470,0,0.0,100.0,OK,False,None
+job_level,int64,1470,1470,0,0.0,100.0,OK,False,None
+job_role,object,1470,1470,0,0.0,100.0,OK,False,None
+job_satisfaction,int64,1470,1470,0,0.0,100.0,OK,False,None
+marital_status,object,1470,1470,0,0.0,100.0,OK,False,None
+monthly_income,int64,1470,1470,0,0.0,100.0,FLAGGED,True,7.8% values outside IQR bounds
+monthly_rate,int64,1470,1470,0,0.0,100.0,OK,False,None
+num_companies_worked,int64,1470,1470,0,0.0,100.0,OK,False,None
+overtime,int64,1470,1470,0,0.0,100.0,OK,False,None
+pct_salary_hike,int64,1470,1470,0,0.0,100.0,OK,False,None
+performance_rating,int64,1470,1470,0,0.0,100.0,OK,False,None
+relationship_satisfaction,int64,1470,1470,0,0.0,100.0,OK,False,None
+stock_option_level,int64,1470,1470,0,0.0,100.0,FLAGGED,True,5.8% values outside IQR bounds
+total_working_years,int64,1470,1470,0,0.0,100.0,OK,False,None
+training_times_last_year,int64,1470,1470,0,0.0,100.0,FLAGGED,True,16.2% values outside IQR bounds
+work_life_balance,int64,1470,1470,0,0.0,100.0,OK,False,None
+years_at_company,int64,1470,1470,0,0.0,100.0,FLAGGED,True,7.1% values outside IQR bounds
+years_in_current_role,int64,1470,1470,0,0.0,100.0,OK,False,None
+years_since_last_promotion,int64,1470,1470,0,0.0,100.0,FLAGGED,True,7.3% values outside IQR bounds
+years_with_curr_manager,int64,1470,1470,0,0.0,100.0,OK,False,None
+source_channel,object,1470,1470,0,0.0,100.0,OK,False,None
+funnel_stage_reached,object,1470,1470,0,0.0,100.0,OK,False,None
+application_date,datetime64[ns],1470,1470,0,0.0,100.0,OK,False,None
+days_to_hire,float64,1470,188,1282,87.2,12.8,FLAGGED,True,87.2% missing values
+hire_date,datetime64[ns],1470,188,1282,87.2,12.8,FLAGGED,True,87.2% missing values
+stage_rank,int64,1470,1470,0,0.0,100.0,OK,False,None

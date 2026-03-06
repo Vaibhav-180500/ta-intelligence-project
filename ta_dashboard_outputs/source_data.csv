@@ -1,0 +1,6 @@
+source_channel,total_applicants,hired,avg_days_to_hire,hire_rate,hire_rate_pct,hire_rate_rank
+Agency,128,12,43.2,0.0938,9.4,4
+Careers Page,179,22,44.7,0.1229,12.3,3
+Employee Referral,343,65,46.7,0.1895,19.0,1
+Job Board,294,44,48.7,0.1497,15.0,2
+LinkedIn,526,45,46.9,0.0856,8.6,5

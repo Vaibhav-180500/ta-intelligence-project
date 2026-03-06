@@ -1,0 +1,11 @@
+stage,sort_order,gender,candidate_count,stage_total,gender_share,gender_share_pct
+Application,0,Male,882,1470,0.6,60.0
+Application,0,Female,588,1470,0.4,40.0
+Screen,1,Male,369,617,0.5981,59.8
+Screen,1,Female,248,617,0.4019,40.2
+Interview,2,Male,237,392,0.6046,60.5
+Interview,2,Female,155,392,0.3954,39.5
+Offer,3,Male,135,210,0.6429,64.3
+Offer,3,Female,75,210,0.3571,35.7
+Hire,4,Male,125,188,0.6649,66.5
+Hire,4,Female,63,188,0.3351,33.5

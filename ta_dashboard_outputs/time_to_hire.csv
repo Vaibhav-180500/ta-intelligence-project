@@ -1,0 +1,4 @@
+department,median_days_to_hire,avg_days_to_hire,total_hires,p75_days_to_hire,min_days_to_hire,max_days_to_hire,sort_order
+Human Resources,31.0,31.4,7,35.5,22.0,38.0,0
+Sales,32.0,33.4,65,41.0,20.0,49.0,1
+Research & Development,55.0,55.2,116,65.0,36.0,74.0,2
